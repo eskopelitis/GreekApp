@@ -1,0 +1,378 @@
+{
+  "alphabet": [
+    {"letter": "Α α", "name": "Alpha", "ipa": "a", "romanized": "a", "description": "Like 'a' in 'father'. Pure open vowel — mouth wide open.", "example_word": "άντρας", "example_meaning": "man"},
+    {"letter": "Β β", "name": "Beta", "ipa": "v", "romanized": "v", "description": "Like 'v' in 'voice'. Press upper teeth to lower lip.", "example_word": "βιβλίο", "example_meaning": "book"},
+    {"letter": "Γ γ", "name": "Gamma", "ipa": "ɣ", "romanized": "g/y", "description": "Voiced velar fricative — like a soft 'g' in the throat, or 'y' before front vowels.", "example_word": "γάλα", "example_meaning": "milk"},
+    {"letter": "Δ δ", "name": "Delta", "ipa": "ð", "romanized": "d", "description": "Like 'th' in 'this' (voiced). Tongue between teeth or behind upper teeth.", "example_word": "δέντρο", "example_meaning": "tree"},
+    {"letter": "Ε ε", "name": "Epsilon", "ipa": "e", "romanized": "e", "description": "Like 'e' in 'bed'. Mid front vowel, lips slightly spread.", "example_word": "εδώ", "example_meaning": "here"},
+    {"letter": "Ζ ζ", "name": "Zeta", "ipa": "z", "romanized": "z", "description": "Like 'z' in 'zebra'. Voiced sibilant — same as English.", "example_word": "ζώο", "example_meaning": "animal"},
+    {"letter": "Η η", "name": "Eta", "ipa": "i", "romanized": "i", "description": "Like 'ee' in 'see'. High front vowel — same sound as Ι and Υ.", "example_word": "ήλιος", "example_meaning": "sun"},
+    {"letter": "Θ θ", "name": "Theta", "ipa": "θ", "romanized": "th", "description": "Like 'th' in 'think' (voiceless). Tongue between teeth.", "example_word": "θάλασσα", "example_meaning": "sea"},
+    {"letter": "Ι ι", "name": "Iota", "ipa": "i", "romanized": "i", "description": "Like 'ee' in 'see'. Pure high front vowel.", "example_word": "ιδέα", "example_meaning": "idea"},
+    {"letter": "Κ κ", "name": "Kappa", "ipa": "k", "romanized": "k", "description": "Like 'k' in 'key' but without aspiration — less puff of air than English.", "example_word": "καφές", "example_meaning": "coffee"},
+    {"letter": "Λ λ", "name": "Lambda", "ipa": "l", "romanized": "l", "description": "Like 'l' in 'love'. Clear lateral, not dark like English final-L.", "example_word": "λεμόνι", "example_meaning": "lemon"},
+    {"letter": "Μ μ", "name": "Mu", "ipa": "m", "romanized": "m", "description": "Like 'm' in 'mother'. Bilabial nasal — same as English.", "example_word": "μήλο", "example_meaning": "apple"},
+    {"letter": "Ν ν", "name": "Nu", "ipa": "n", "romanized": "n", "description": "Like 'n' in 'nice'. Alveolar nasal — same as English.", "example_word": "νερό", "example_meaning": "water"},
+    {"letter": "Ξ ξ", "name": "Xi", "ipa": "ks", "romanized": "x/ks", "description": "Like 'ks' in 'axe'. Always this cluster — never just 'z'.", "example_word": "ξένος", "example_meaning": "foreign"},
+    {"letter": "Ο ο", "name": "Omicron", "ipa": "o", "romanized": "o", "description": "Like 'o' in 'more'. Mid back rounded vowel — same sound as Ω.", "example_word": "όνομα", "example_meaning": "name"},
+    {"letter": "Π π", "name": "Pi", "ipa": "p", "romanized": "p", "description": "Like 'p' in 'pen' but without aspiration — no puff of air.", "example_word": "πόρτα", "example_meaning": "door"},
+    {"letter": "Ρ ρ", "name": "Rho", "ipa": "r", "romanized": "r", "description": "Tapped or trilled 'r' — like Spanish 'r'. The tongue tip briefly taps behind upper teeth.", "example_word": "ρόδι", "example_meaning": "pomegranate"},
+    {"letter": "Σ σ ς", "name": "Sigma", "ipa": "s", "romanized": "s", "description": "Like 's' in 'sun'. Use ς only at the end of words.", "example_word": "σπίτι", "example_meaning": "house"},
+    {"letter": "Τ τ", "name": "Tau", "ipa": "t", "romanized": "t", "description": "Like 't' in 'top' but without aspiration — no puff of air.", "example_word": "τραπέζι", "example_meaning": "table"},
+    {"letter": "Υ υ", "name": "Upsilon", "ipa": "i", "romanized": "y/i", "description": "Like 'ee' in 'see'. Merges with Η and Ι in Modern Greek pronunciation.", "example_word": "υπνοδωμάτιο", "example_meaning": "bedroom"},
+    {"letter": "Φ φ", "name": "Phi", "ipa": "f", "romanized": "f", "description": "Like 'f' in 'fire'. Upper teeth on lower lip — same as English.", "example_word": "φίλος", "example_meaning": "friend"},
+    {"letter": "Χ χ", "name": "Chi", "ipa": "x", "romanized": "ch", "description": "Like Scottish 'loch' or German 'Bach'. Velar fricative — air through back of throat.", "example_word": "χέρι", "example_meaning": "hand"},
+    {"letter": "Ψ ψ", "name": "Psi", "ipa": "ps", "romanized": "ps", "description": "Like 'ps' in 'lips'. Always this cluster.", "example_word": "ψωμί", "example_meaning": "bread"},
+    {"letter": "Ω ω", "name": "Omega", "ipa": "o", "romanized": "o", "description": "Same as Omicron in Modern Greek — /o/ sound. The 'long/short' distinction is gone.", "example_word": "ώρα", "example_meaning": "hour/time"}
+  ],
+  "vocabulary": {
+    "greetings": [
+      {"greek": "γεια", "transliteration": "ya", "ipa": "ja", "english": "hi / bye (informal)", "difficulty": 1, "audio_note": "The γ before ε/ι sounds like English 'y'"},
+      {"greek": "γεια σου", "transliteration": "ya sou", "ipa": "ja su", "english": "hello / goodbye (singular informal)", "difficulty": 1, "audio_note": ""},
+      {"greek": "γεια σας", "transliteration": "ya sas", "ipa": "ja sas", "english": "hello / goodbye (plural/formal)", "difficulty": 1, "audio_note": "Use with strangers or groups"},
+      {"greek": "καλημέρα", "transliteration": "kali-ME-ra", "ipa": "kali'mera", "english": "good morning", "difficulty": 1, "audio_note": "Stress on the 3rd syllable: ME"},
+      {"greek": "καλησπέρα", "transliteration": "kali-SPE-ra", "ipa": "kalis'pera", "english": "good evening", "difficulty": 1, "audio_note": "Stress on the 3rd syllable: SPE"},
+      {"greek": "καληνύχτα", "transliteration": "kali-NIH-ta", "ipa": "kali'nixta", "english": "good night", "difficulty": 1, "audio_note": "χ is velar fricative like Scottish 'loch'"},
+      {"greek": "αντίο", "transliteration": "an-TI-o", "ipa": "a'ndio", "english": "goodbye", "difficulty": 1, "audio_note": ""},
+      {"greek": "ευχαριστώ", "transliteration": "ef-ha-ri-STO", "ipa": "efxaris'to", "english": "thank you", "difficulty": 2, "audio_note": "ευ = ef, χ = velar fricative"},
+      {"greek": "παρακαλώ", "transliteration": "pa-ra-ka-LO", "ipa": "paraka'lo", "english": "please / you're welcome", "difficulty": 2, "audio_note": "Stress on final syllable"},
+      {"greek": "συγγνώμη", "transliteration": "sig-NO-mi", "ipa": "siɣ'nomi", "english": "excuse me / sorry", "difficulty": 2, "audio_note": "γγ makes a nasal-g sound"},
+      {"greek": "ναι", "transliteration": "ne", "ipa": "ne", "english": "yes", "difficulty": 1, "audio_note": "Careful: sounds like English 'no' but means yes!"},
+      {"greek": "όχι", "transliteration": "O-hi", "ipa": "'oxi", "english": "no", "difficulty": 1, "audio_note": "χ is the velar fricative"},
+      {"greek": "εντάξει", "transliteration": "en-DA-ksi", "ipa": "en'daksi", "english": "okay / alright", "difficulty": 1, "audio_note": ""},
+      {"greek": "πώς είσαι", "transliteration": "pos I-se", "ipa": "pos 'ise", "english": "how are you? (informal)", "difficulty": 2, "audio_note": ""},
+      {"greek": "καλά", "transliteration": "ka-LA", "ipa": "ka'la", "english": "fine / well / good", "difficulty": 1, "audio_note": "Stress on final syllable"}
+    ],
+    "numbers": [
+      {"greek": "μηδέν", "transliteration": "mi-DEN", "ipa": "mi'ðen", "english": "zero", "difficulty": 1},
+      {"greek": "ένα", "transliteration": "E-na", "ipa": "'ena", "english": "one", "difficulty": 1},
+      {"greek": "δύο", "transliteration": "DI-o", "ipa": "'ðio", "english": "two", "difficulty": 1},
+      {"greek": "τρία", "transliteration": "TRI-a", "ipa": "'tria", "english": "three", "difficulty": 1},
+      {"greek": "τέσσερα", "transliteration": "TE-se-ra", "ipa": "'tesera", "english": "four", "difficulty": 1},
+      {"greek": "πέντε", "transliteration": "PEN-de", "ipa": "'pende", "english": "five", "difficulty": 1},
+      {"greek": "έξι", "transliteration": "EK-si", "ipa": "'eksi", "english": "six", "difficulty": 1},
+      {"greek": "επτά", "transliteration": "ep-TA", "ipa": "ep'ta", "english": "seven", "difficulty": 1},
+      {"greek": "οκτώ", "transliteration": "ok-TO", "ipa": "ok'to", "english": "eight", "difficulty": 1},
+      {"greek": "εννέα", "transliteration": "e-NE-a", "ipa": "e'nea", "english": "nine", "difficulty": 1},
+      {"greek": "δέκα", "transliteration": "DE-ka", "ipa": "'ðeka", "english": "ten", "difficulty": 1},
+      {"greek": "είκοσι", "transliteration": "I-ko-si", "ipa": "'ikosi", "english": "twenty", "difficulty": 1},
+      {"greek": "τριάντα", "transliteration": "tri-AN-ta", "ipa": "tri'anta", "english": "thirty", "difficulty": 2},
+      {"greek": "σαράντα", "transliteration": "sa-RAN-ta", "ipa": "sa'ranta", "english": "forty", "difficulty": 2},
+      {"greek": "πενήντα", "transliteration": "pe-NIN-da", "ipa": "pe'ninda", "english": "fifty", "difficulty": 2},
+      {"greek": "εκατό", "transliteration": "e-ka-TO", "ipa": "eka'to", "english": "one hundred", "difficulty": 2},
+      {"greek": "χίλια", "transliteration": "HI-lia", "ipa": "'xilia", "english": "one thousand", "difficulty": 2}
+    ],
+    "food": [
+      {"greek": "νερό", "transliteration": "ne-RO", "ipa": "ne'ro", "english": "water", "difficulty": 1},
+      {"greek": "καφές", "transliteration": "ka-FES", "ipa": "ka'fes", "english": "coffee", "difficulty": 1},
+      {"greek": "ψωμί", "transliteration": "pso-MI", "ipa": "pso'mi", "english": "bread", "difficulty": 1},
+      {"greek": "τυρί", "transliteration": "ti-RI", "ipa": "ti'ri", "english": "cheese", "difficulty": 1},
+      {"greek": "ελιές", "transliteration": "e-LIES", "ipa": "e'lies", "english": "olives", "difficulty": 1},
+      {"greek": "ελαιόλαδο", "transliteration": "e-le-O-la-do", "ipa": "eleo'laðo", "english": "olive oil", "difficulty": 3},
+      {"greek": "κρέας", "transliteration": "KRE-as", "ipa": "'kreas", "english": "meat", "difficulty": 2},
+      {"greek": "ψάρι", "transliteration": "PSA-ri", "ipa": "'psari", "english": "fish", "difficulty": 1},
+      {"greek": "σαλάτα", "transliteration": "sa-LA-ta", "ipa": "sa'lata", "english": "salad", "difficulty": 1},
+      {"greek": "μήλο", "transliteration": "MI-lo", "ipa": "'milo", "english": "apple", "difficulty": 1},
+      {"greek": "λεμόνι", "transliteration": "le-MO-ni", "ipa": "le'moni", "english": "lemon", "difficulty": 1},
+      {"greek": "μέλι", "transliteration": "ME-li", "ipa": "'meli", "english": "honey", "difficulty": 1},
+      {"greek": "κρασί", "transliteration": "kra-SI", "ipa": "kra'si", "english": "wine", "difficulty": 1},
+      {"greek": "μπύρα", "transliteration": "BI-ra", "ipa": "'bira", "english": "beer", "difficulty": 1},
+      {"greek": "γλυκό", "transliteration": "gli-KO", "ipa": "ɣli'ko", "english": "sweet / dessert", "difficulty": 2},
+      {"greek": "σουβλάκι", "transliteration": "sou-VLA-ki", "ipa": "suv'laki", "english": "souvlaki (grilled skewer)", "difficulty": 2},
+      {"greek": "μουσακάς", "transliteration": "mou-sa-KAS", "ipa": "musa'kas", "english": "moussaka", "difficulty": 2},
+      {"greek": "ταβέρνα", "transliteration": "ta-VER-na", "ipa": "ta'verna", "english": "taverna (Greek restaurant)", "difficulty": 1}
+    ],
+    "family": [
+      {"greek": "μητέρα", "transliteration": "mi-TE-ra", "ipa": "mi'tera", "english": "mother", "difficulty": 1},
+      {"greek": "πατέρας", "transliteration": "pa-TE-ras", "ipa": "pa'teras", "english": "father", "difficulty": 1},
+      {"greek": "αδελφός", "transliteration": "a-del-FOS", "ipa": "aðel'fos", "english": "brother", "difficulty": 2},
+      {"greek": "αδελφή", "transliteration": "a-del-FI", "ipa": "aðel'fi", "english": "sister", "difficulty": 2},
+      {"greek": "παιδί", "transliteration": "pe-DI", "ipa": "pe'ði", "english": "child", "difficulty": 1},
+      {"greek": "γιος", "transliteration": "yos", "ipa": "jos", "english": "son", "difficulty": 1},
+      {"greek": "κόρη", "transliteration": "KO-ri", "ipa": "'kori", "english": "daughter", "difficulty": 1},
+      {"greek": "παππούς", "transliteration": "pa-POOS", "ipa": "pa'pus", "english": "grandfather", "difficulty": 2},
+      {"greek": "γιαγιά", "transliteration": "ya-YA", "ipa": "ja'ja", "english": "grandmother", "difficulty": 1},
+      {"greek": "θείος", "transliteration": "THI-os", "ipa": "'θios", "english": "uncle", "difficulty": 2},
+      {"greek": "θεία", "transliteration": "THI-a", "ipa": "'θia", "english": "aunt", "difficulty": 2},
+      {"greek": "φίλος", "transliteration": "FI-los", "ipa": "'filos", "english": "friend (male)", "difficulty": 1},
+      {"greek": "φίλη", "transliteration": "FI-li", "ipa": "'fili", "english": "friend (female)", "difficulty": 1}
+    ],
+    "colors": [
+      {"greek": "κόκκινο", "transliteration": "KO-ki-no", "ipa": "'kokino", "english": "red", "difficulty": 1},
+      {"greek": "μπλε", "transliteration": "ble", "ipa": "ble", "english": "blue", "difficulty": 1},
+      {"greek": "πράσινο", "transliteration": "PRA-si-no", "ipa": "'prasino", "english": "green", "difficulty": 1},
+      {"greek": "κίτρινο", "transliteration": "KI-tri-no", "ipa": "'kitrino", "english": "yellow", "difficulty": 1},
+      {"greek": "πορτοκαλί", "transliteration": "por-to-ka-LI", "ipa": "portoka'li", "english": "orange", "difficulty": 2},
+      {"greek": "μωβ", "transliteration": "mov", "ipa": "mov", "english": "purple", "difficulty": 1},
+      {"greek": "ροζ", "transliteration": "roz", "ipa": "roz", "english": "pink", "difficulty": 1},
+      {"greek": "άσπρο", "transliteration": "AS-pro", "ipa": "'aspro", "english": "white", "difficulty": 1},
+      {"greek": "μαύρο", "transliteration": "MAV-ro", "ipa": "'mavro", "english": "black", "difficulty": 1},
+      {"greek": "γκρι", "transliteration": "gri", "ipa": "ɡri", "english": "grey", "difficulty": 1},
+      {"greek": "καφέ", "transliteration": "ka-FE", "ipa": "ka'fe", "english": "brown", "difficulty": 1},
+      {"greek": "χρυσό", "transliteration": "hri-SO", "ipa": "xri'so", "english": "gold", "difficulty": 2}
+    ],
+    "verbs": [
+      {"greek": "είμαι", "transliteration": "I-me", "ipa": "'ime", "english": "I am", "difficulty": 1, "conjugation_note": "Irregular verb — must memorize"},
+      {"greek": "έχω", "transliteration": "E-ho", "ipa": "'exo", "english": "I have", "difficulty": 1, "conjugation_note": "Group A verb"},
+      {"greek": "θέλω", "transliteration": "THE-lo", "ipa": "'θelo", "english": "I want", "difficulty": 1, "conjugation_note": "Group A verb"},
+      {"greek": "λέω", "transliteration": "LE-o", "ipa": "'leo", "english": "I say", "difficulty": 2, "conjugation_note": "Contracted verb"},
+      {"greek": "πάω", "transliteration": "PA-o", "ipa": "'pao", "english": "I go", "difficulty": 1, "conjugation_note": "Irregular"},
+      {"greek": "έρχομαι", "transliteration": "ER-ho-me", "ipa": "'erxome", "english": "I come", "difficulty": 2, "conjugation_note": "Deponent verb — passive form, active meaning"},
+      {"greek": "βλέπω", "transliteration": "VLE-po", "ipa": "'vlepo", "english": "I see", "difficulty": 1, "conjugation_note": "Group A verb"},
+      {"greek": "τρώω", "transliteration": "TRO-o", "ipa": "'troo", "english": "I eat", "difficulty": 1, "conjugation_note": "Contracted verb"},
+      {"greek": "πίνω", "transliteration": "PI-no", "ipa": "'pino", "english": "I drink", "difficulty": 1, "conjugation_note": "Group A verb"},
+      {"greek": "μιλάω", "transliteration": "mi-LA-o", "ipa": "mi'lao", "english": "I speak / I talk", "difficulty": 2, "conjugation_note": "Group B verb — stress shifts"},
+      {"greek": "αγαπάω", "transliteration": "a-ga-PA-o", "ipa": "aɣa'pao", "english": "I love", "difficulty": 2, "conjugation_note": "Group B verb"},
+      {"greek": "ξέρω", "transliteration": "KSE-ro", "ipa": "'ksero", "english": "I know", "difficulty": 1, "conjugation_note": "Group A verb"},
+      {"greek": "καταλαβαίνω", "transliteration": "ka-ta-la-VE-no", "ipa": "katala'veno", "english": "I understand", "difficulty": 3, "conjugation_note": "Group A verb"},
+      {"greek": "ακούω", "transliteration": "a-KU-o", "ipa": "a'kuo", "english": "I hear / I listen", "difficulty": 2, "conjugation_note": "Group A verb"},
+      {"greek": "διαβάζω", "transliteration": "ðia-VA-zo", "ipa": "ðia'vazo", "english": "I read / I study", "difficulty": 2, "conjugation_note": "Group A verb"},
+      {"greek": "γράφω", "transliteration": "GRA-fo", "ipa": "'ɣrafo", "english": "I write", "difficulty": 2, "conjugation_note": "Group A verb"},
+      {"greek": "δουλεύω", "transliteration": "du-LE-vo", "ipa": "ðu'levo", "english": "I work", "difficulty": 2, "conjugation_note": "Group A verb"},
+      {"greek": "μένω", "transliteration": "ME-no", "ipa": "'meno", "english": "I stay / I live (reside)", "difficulty": 1, "conjugation_note": "Group A verb"},
+      {"greek": "κοιμάμαι", "transliteration": "ki-MA-me", "ipa": "ki'mame", "english": "I sleep", "difficulty": 2, "conjugation_note": "Deponent — Group B passive form"}
+    ],
+    "travel": [
+      {"greek": "αεροδρόμιο", "transliteration": "ae-ro-DRO-mi-o", "ipa": "aero'ðromio", "english": "airport", "difficulty": 3},
+      {"greek": "ξενοδοχείο", "transliteration": "kse-no-ðo-HI-o", "ipa": "ksenoðo'xio", "english": "hotel", "difficulty": 3},
+      {"greek": "παραλία", "transliteration": "pa-ra-LI-a", "ipa": "para'lia", "english": "beach", "difficulty": 2},
+      {"greek": "μουσείο", "transliteration": "mu-SI-o", "ipa": "mu'sio", "english": "museum", "difficulty": 2},
+      {"greek": "εκκλησία", "transliteration": "ek-li-SI-a", "ipa": "ekli'sia", "english": "church", "difficulty": 2},
+      {"greek": "αγορά", "transliteration": "a-go-RA", "ipa": "aɣo'ra", "english": "market / agora", "difficulty": 1},
+      {"greek": "ταξί", "transliteration": "tak-SI", "ipa": "tak'si", "english": "taxi", "difficulty": 1},
+      {"greek": "λεωφορείο", "transliteration": "le-o-fo-RI-o", "ipa": "leofo'rio", "english": "bus", "difficulty": 3},
+      {"greek": "τρένο", "transliteration": "TRE-no", "ipa": "'treno", "english": "train", "difficulty": 1},
+      {"greek": "πλοίο", "transliteration": "PLI-o", "ipa": "'plio", "english": "ship / ferry", "difficulty": 2},
+      {"greek": "εισιτήριο", "transliteration": "i-si-TI-ri-o", "ipa": "isi'tirio", "english": "ticket", "difficulty": 3},
+      {"greek": "χάρτης", "transliteration": "HAR-tis", "ipa": "'xartis", "english": "map", "difficulty": 2},
+      {"greek": "δεξιά", "transliteration": "ðek-SIA", "ipa": "ðek'sia", "english": "right (direction)", "difficulty": 2},
+      {"greek": "αριστερά", "transliteration": "a-ris-te-RA", "ipa": "ariste'ra", "english": "left (direction)", "difficulty": 2},
+      {"greek": "ευθεία", "transliteration": "ef-THI-a", "ipa": "ef'θia", "english": "straight ahead", "difficulty": 2}
+    ],
+    "body": [
+      {"greek": "κεφάλι", "transliteration": "ke-FA-li", "ipa": "ke'fali", "english": "head", "difficulty": 1},
+      {"greek": "μάτι", "transliteration": "MA-ti", "ipa": "'mati", "english": "eye", "difficulty": 1},
+      {"greek": "μύτη", "transliteration": "MI-ti", "ipa": "'miti", "english": "nose", "difficulty": 1},
+      {"greek": "στόμα", "transliteration": "STO-ma", "ipa": "'stoma", "english": "mouth", "difficulty": 1},
+      {"greek": "αυτί", "transliteration": "af-TI", "ipa": "af'ti", "english": "ear", "difficulty": 1},
+      {"greek": "χέρι", "transliteration": "HE-ri", "ipa": "'xeri", "english": "hand / arm", "difficulty": 1},
+      {"greek": "πόδι", "transliteration": "PO-ði", "ipa": "'poði", "english": "foot / leg", "difficulty": 1},
+      {"greek": "πλάτη", "transliteration": "PLA-ti", "ipa": "'plati", "english": "back", "difficulty": 1},
+      {"greek": "στήθος", "transliteration": "STI-thos", "ipa": "'stiθos", "english": "chest", "difficulty": 2},
+      {"greek": "κοιλιά", "transliteration": "ki-LIA", "ipa": "ki'lia", "english": "belly / stomach", "difficulty": 2}
+    ],
+    "adjectives": [
+      {"greek": "καλός", "transliteration": "ka-LOS", "ipa": "ka'los", "english": "good (masc.)", "difficulty": 1, "note": "Inflects for gender/case: καλός/καλή/καλό"},
+      {"greek": "κακός", "transliteration": "ka-KOS", "ipa": "ka'kos", "english": "bad (masc.)", "difficulty": 1},
+      {"greek": "μεγάλος", "transliteration": "me-GA-los", "ipa": "me'ɣalos", "english": "big / great (masc.)", "difficulty": 1},
+      {"greek": "μικρός", "transliteration": "mi-KROS", "ipa": "mi'kros", "english": "small / little (masc.)", "difficulty": 1},
+      {"greek": "ωραίος", "transliteration": "o-RE-os", "ipa": "o'reos", "english": "beautiful / nice (masc.)", "difficulty": 2},
+      {"greek": "ζεστός", "transliteration": "zes-TOS", "ipa": "zes'tos", "english": "hot / warm (masc.)", "difficulty": 2},
+      {"greek": "κρύος", "transliteration": "KRI-os", "ipa": "'krios", "english": "cold (masc.)", "difficulty": 1},
+      {"greek": "γρήγορος", "transliteration": "GRI-go-ros", "ipa": "'ɣriɣoros", "english": "fast / quick (masc.)", "difficulty": 2},
+      {"greek": "αργός", "transliteration": "ar-GOS", "ipa": "ar'ɣos", "english": "slow (masc.)", "difficulty": 2},
+      {"greek": "νέος", "transliteration": "NE-os", "ipa": "'neos", "english": "new / young (masc.)", "difficulty": 1},
+      {"greek": "παλιός", "transliteration": "pa-LIOS", "ipa": "pa'lios", "english": "old / ancient (masc.)", "difficulty": 2},
+      {"greek": "ακριβός", "transliteration": "a-kri-VOS", "ipa": "akri'vos", "english": "expensive (masc.)", "difficulty": 2},
+      {"greek": "φτηνός", "transliteration": "fti-NOS", "ipa": "fti'nos", "english": "cheap (masc.)", "difficulty": 2}
+    ]
+  },
+  "phrases": [
+    {"greek": "Πώς σε λένε;", "transliteration": "Pos se LE-ne?", "ipa": "pos se 'lene", "english": "What's your name? (informal)", "difficulty": 1},
+    {"greek": "Με λένε...", "transliteration": "Me LE-ne...", "ipa": "me 'lene", "english": "My name is...", "difficulty": 1},
+    {"greek": "Από πού είσαι;", "transliteration": "A-po pu I-se?", "ipa": "a'po pu 'ise", "english": "Where are you from?", "difficulty": 2},
+    {"greek": "Είμαι από...", "transliteration": "I-me a-PO...", "ipa": "'ime a'po", "english": "I am from...", "difficulty": 1},
+    {"greek": "Μιλάς ελληνικά;", "transliteration": "Mi-LAS e-li-ni-KA?", "ipa": "mi'las elini'ka", "english": "Do you speak Greek?", "difficulty": 2},
+    {"greek": "Λίγο ελληνικά.", "transliteration": "LI-go e-li-ni-KA.", "ipa": "'liɣo elini'ka", "english": "A little Greek.", "difficulty": 2},
+    {"greek": "Δεν καταλαβαίνω.", "transliteration": "Den ka-ta-la-VE-no.", "ipa": "ðen katala'veno", "english": "I don't understand.", "difficulty": 2},
+    {"greek": "Μπορείς να το επαναλάβεις;", "transliteration": "Bo-RIS na to e-pa-na-LA-vis?", "ipa": "bo'ris na to epana'lavis", "english": "Can you repeat that?", "difficulty": 3},
+    {"greek": "Πού είναι η τουαλέτα;", "transliteration": "Pu I-ne i tu-a-LE-ta?", "ipa": "pu 'ine i tua'leta", "english": "Where is the bathroom?", "difficulty": 2},
+    {"greek": "Πόσο κάνει αυτό;", "transliteration": "PO-so KA-ni af-TO?", "ipa": "'poso 'kani af'to", "english": "How much does this cost?", "difficulty": 2},
+    {"greek": "Θέλω να παραγγείλω.", "transliteration": "THE-lo na pa-ran-GI-lo.", "ipa": "'θelo na paran'ɣilo", "english": "I would like to order.", "difficulty": 3},
+    {"greek": "Τον λογαριασμό παρακαλώ.", "transliteration": "Ton lo-ga-ria-SMO pa-ra-ka-LO.", "ipa": "ton loɣaria'zmo paraka'lo", "english": "The bill please.", "difficulty": 3},
+    {"greek": "Χαίρομαι που σε γνωρίζω.", "transliteration": "HE-ro-me pu se gno-RI-zo.", "ipa": "'xerome pu se ɣno'rizo", "english": "Nice to meet you.", "difficulty": 3},
+    {"greek": "Αγαπώ την Ελλάδα.", "transliteration": "A-ga-PO tin e-LA-ða.", "ipa": "aɣa'po tin e'laða", "english": "I love Greece.", "difficulty": 2},
+    {"greek": "Ζω στην Αθήνα.", "transliteration": "Zo stin a-THI-na.", "ipa": "zo stin a'θina", "english": "I live in Athens.", "difficulty": 2},
+    {"greek": "Πηγαίνω στο σούπερ μάρκετ.", "transliteration": "Pi-GE-no sto SU-per MAR-ket.", "ipa": "pi'ɣeno sto 'super 'market", "english": "I'm going to the supermarket.", "difficulty": 3}
+  ],
+  "sentences": [
+    {"greek": "Το σπίτι είναι μεγάλο.", "ipa": "to 'spiti 'ine me'ɣalo", "english": "The house is big.", "grammar_note": "Neuter article τo + noun + linking verb + adjective neuter form", "difficulty": 1},
+    {"greek": "Η μητέρα μου μαγειρεύει καλά.", "ipa": "i mi'tera mu maʝi'revi ka'la", "english": "My mother cooks well.", "grammar_note": "Subject + possessive pronoun + verb + adverb", "difficulty": 2},
+    {"greek": "Πηγαίνω στην αγορά κάθε μέρα.", "ipa": "pi'ɣeno stin aɣo'ra 'kaθe 'mera", "english": "I go to the market every day.", "grammar_note": "Verb + preposition στ + accusative + time expression", "difficulty": 2},
+    {"greek": "Μου αρέσει ο καφές.", "ipa": "mu a'resi o ka'fes", "english": "I like coffee. (lit: Coffee pleases me)", "grammar_note": "Indirect object pronoun + αρέσει + nominative subject", "difficulty": 2},
+    {"greek": "Δεν έχω χρόνο σήμερα.", "ipa": "ðen 'exo 'xrono 'simera", "english": "I don't have time today.", "grammar_note": "δεν negation + verb + direct object + time adverb", "difficulty": 2},
+    {"greek": "Τα παιδιά παίζουν στην παραλία.", "ipa": "ta pe'ðia 'pezun stin para'lia", "english": "The children are playing on the beach.", "grammar_note": "Plural neuter article + noun + verb (3rd pl) + prepositional phrase", "difficulty": 3},
+    {"greek": "Θέλω να πιω ένα ποτήρι νερό.", "ipa": "'θelo na pio 'ena po'tiri ne'ro", "english": "I want to drink a glass of water.", "grammar_note": "θέλω + να + subjunctive + article + noun + genitive noun", "difficulty": 3},
+    {"greek": "Μπορείς να με βοηθήσεις;", "ipa": "bo'ris na me voiθi'sis", "english": "Can you help me?", "grammar_note": "μπορώ + να + perfective subjunctive + personal pronoun", "difficulty": 3},
+    {"greek": "Είμαι κουρασμένος από τη δουλειά.", "ipa": "'ime kura'zmenos apo ti ðu'lia", "english": "I am tired from work.", "grammar_note": "Linking verb + verbal adjective + preposition από + noun", "difficulty": 3},
+    {"greek": "Χθες είδα μια ωραία ταινία.", "ipa": "'xθes 'iða 'mia o'rea te'nia", "english": "Yesterday I saw a beautiful film.", "grammar_note": "Time adverb + verb (past) + article + adjective + noun (feminine accusative)", "difficulty": 3}
+  ],
+  "grammar": {
+    "articles": {
+      "title": "The Greek Article",
+      "explanation": "Greek has definite and indefinite articles that change for gender (masculine/feminine/neuter) and case (nominative/accusative/genitive). Unlike English, Greek articles are used much more frequently.",
+      "definite": {
+        "title": "Definite Article (the)",
+        "table": {
+          "headers": ["Case", "Masculine", "Feminine", "Neuter"],
+          "rows": [
+            ["Nominative (subject)", "ο", "η", "το"],
+            ["Accusative (object)", "τον", "την", "το"],
+            ["Genitive (possession/of)", "του", "της", "του"]
+          ]
+        },
+        "plural": {
+          "headers": ["Case", "Masculine", "Feminine", "Neuter"],
+          "rows": [
+            ["Nominative", "οι", "οι", "τα"],
+            ["Accusative", "τους", "τις", "τα"],
+            ["Genitive", "των", "των", "των"]
+          ]
+        }
+      },
+      "indefinite": {
+        "title": "Indefinite Article (a/an)",
+        "table": {
+          "headers": ["Case", "Masculine", "Feminine", "Neuter"],
+          "rows": [
+            ["Nominative", "ένας", "μια/μία", "ένα"],
+            ["Accusative", "έναν", "μια/μία", "ένα"],
+            ["Genitive", "ενός", "μιας", "ενός"]
+          ]
+        },
+        "note": "There is no plural indefinite article in Greek (same as 'some' in English)."
+      }
+    },
+    "nouns": {
+      "title": "Greek Noun Declension",
+      "explanation": "Greek nouns decline across 4 cases and have 3 genders. The good news: once you learn the patterns, they're consistent.",
+      "genders": {
+        "masculine": {
+          "title": "Masculine Nouns (ο)",
+          "common_ending": "-ος",
+          "example": "φίλος (friend)",
+          "table": {
+            "headers": ["Case", "Singular", "Plural"],
+            "rows": [
+              ["Nominative", "ο φίλ-ος", "οι φίλ-οι"],
+              ["Accusative", "τον φίλ-ο", "τους φίλ-ους"],
+              ["Genitive", "του φίλ-ου", "των φίλ-ων"],
+              ["Vocative", "φίλ-ε!", "φίλ-οι!"]
+            ]
+          }
+        },
+        "feminine": {
+          "title": "Feminine Nouns (η)",
+          "common_ending": "-α/-η",
+          "example": "γυναίκα (woman)",
+          "table": {
+            "headers": ["Case", "Singular", "Plural"],
+            "rows": [
+              ["Nominative", "η γυναίκ-α", "οι γυναίκ-ες"],
+              ["Accusative", "τη(ν) γυναίκ-α", "τις γυναίκ-ες"],
+              ["Genitive", "της γυναίκ-ας", "των γυναικ-ών"],
+              ["Vocative", "γυναίκ-α!", "γυναίκ-ες!"]
+            ]
+          }
+        },
+        "neuter": {
+          "title": "Neuter Nouns (το)",
+          "common_ending": "-ο/-ι",
+          "example": "παιδί (child)",
+          "table": {
+            "headers": ["Case", "Singular", "Plural"],
+            "rows": [
+              ["Nominative", "το παιδ-ί", "τα παιδ-ιά"],
+              ["Accusative", "το παιδ-ί", "τα παιδ-ιά"],
+              ["Genitive", "του παιδ-ιού", "των παιδ-ιών"],
+              ["Vocative", "παιδ-ί!", "παιδ-ιά!"]
+            ]
+          }
+        }
+      }
+    },
+    "verbs_present": {
+      "title": "Present Tense Conjugation",
+      "explanation": "Greek verbs are divided into two groups based on stress. Group A verbs are stressed before the final syllable; Group B verbs are stressed on the final syllable of the stem.",
+      "group_a": {
+        "title": "Group A Verbs — stress NOT on final syllable",
+        "example": "γράφω (to write)",
+        "table": {
+          "headers": ["Person", "Greek", "IPA", "English"],
+          "rows": [
+            ["1st singular", "γράφ-ω", "'ɣrafo", "I write"],
+            ["2nd singular", "γράφ-εις", "'ɣrafis", "you write"],
+            ["3rd singular", "γράφ-ει", "'ɣrafi", "he/she/it writes"],
+            ["1st plural", "γράφ-ουμε", "'ɣrafume", "we write"],
+            ["2nd plural", "γράφ-ετε", "'ɣrafete", "you (pl.) write"],
+            ["3rd plural", "γράφ-ουν(ε)", "'ɣrafune", "they write"]
+          ]
+        }
+      },
+      "group_b": {
+        "title": "Group B Verbs — stress on final syllable of stem",
+        "example": "μιλάω / μιλώ (to speak)",
+        "table": {
+          "headers": ["Person", "Greek", "IPA", "English"],
+          "rows": [
+            ["1st singular", "μιλ-άω / μιλ-ώ", "mi'lao / mi'lo", "I speak"],
+            ["2nd singular", "μιλ-άς", "mi'las", "you speak"],
+            ["3rd singular", "μιλ-άει / μιλ-ά", "mi'lai / mi'la", "he/she speaks"],
+            ["1st plural", "μιλ-άμε", "mi'lame", "we speak"],
+            ["2nd plural", "μιλ-άτε", "mi'late", "you (pl.) speak"],
+            ["3rd plural", "μιλ-άνε / μιλ-ούν", "mi'lane / mi'lun", "they speak"]
+          ]
+        }
+      },
+      "to_be": {
+        "title": "Εἶμαι — To Be (Irregular, must memorize)",
+        "table": {
+          "headers": ["Person", "Greek", "IPA", "English"],
+          "rows": [
+            ["1st singular", "εἶμαι", "'ime", "I am"],
+            ["2nd singular", "εἶσαι", "'ise", "you are"],
+            ["3rd singular", "εἶναι", "'ine", "he/she/it is"],
+            ["1st plural", "εἴμαστε", "'imaste", "we are"],
+            ["2nd plural", "εἴστε / εἶστε", "'iste", "you (pl.) are"],
+            ["3rd plural", "εἶναι", "'ine", "they are"]
+          ]
+        }
+      }
+    },
+    "pronouns": {
+      "title": "Personal Pronouns",
+      "subject": {
+        "title": "Subject Pronouns (usually omitted — verb ending shows person)",
+        "table": {
+          "headers": ["Person", "Greek", "IPA", "English"],
+          "rows": [
+            ["1st singular", "εγώ", "e'ɣo", "I"],
+            ["2nd singular", "εσύ", "e'si", "you"],
+            ["3rd singular m.", "αυτός", "af'tos", "he"],
+            ["3rd singular f.", "αυτή", "af'ti", "she"],
+            ["3rd singular n.", "αυτό", "af'to", "it"],
+            ["1st plural", "εμείς", "e'mis", "we"],
+            ["2nd plural", "εσείς", "e'sis", "you (pl.)"],
+            ["3rd plural", "αυτοί/αυτές/αυτά", "af'ti/af'tes/af'ta", "they"]
+          ]
+        }
+      }
+    }
+  },
+  "pronunciation_rules": [
+    {"rule": "γ before ε, η, ι, υ, αι, ει, οι", "sound": "/j/ like English 'yes'", "example": "γεια /ja/"},
+    {"rule": "γ before α, ο, ω, ου, consonants", "sound": "/ɣ/ voiced velar fricative — like a soft 'g'", "example": "γάλα /ˈɣala/"},
+    {"rule": "γγ / γκ at start of word", "sound": "/g/ or /ŋg/", "example": "γκρι /ɡri/"},
+    {"rule": "μπ at start of word", "sound": "/b/", "example": "μπλε /ble/"},
+    {"rule": "μπ in middle of word", "sound": "/mb/", "example": "αμπέλι /a'mbeli/"},
+    {"rule": "ντ at start of word", "sound": "/d/", "example": "ντομάτα /do'mata/"},
+    {"rule": "ντ in middle of word", "sound": "/nd/", "example": "εντάξει /en'daksi/"},
+    {"rule": "αι", "sound": "/e/ — same as ε", "example": "παιδί /pe'ði/"},
+    {"rule": "οι / υ / η / ει", "sound": "/i/ — all merge to same /i/ sound", "example": "οικογένεια /ikoje'nia/"},
+    {"rule": "ου", "sound": "/u/ — like 'oo' in moon", "example": "ουρανός /ura'nos/"},
+    {"rule": "ευ before voiced consonant or vowel", "sound": "/ev/", "example": "ευρώ /ev'ro/"},
+    {"rule": "ευ before voiceless consonant", "sound": "/ef/", "example": "ευχαριστώ /efxaris'to/"},
+    {"rule": "αυ before voiced consonant or vowel", "sound": "/av/", "example": "αύριο /'avrio/"},
+    {"rule": "αυ before voiceless consonant", "sound": "/af/", "example": "αυτός /af'tos/"}
+  ]
+}

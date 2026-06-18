@@ -1,0 +1,49 @@
+# Code-only graphify corpus — keeps everything local (no LLM key needed).
+# Heavy / generated / vendored trees:
+venv/
+node_modules/
+tools/
+# Other virtualenv names (tools/ already covers these, kept for any stray copies):
+*-env/
+.venv/
+dist/
+build/
+.pytest_cache/
+__pycache__/
+.opencode/
+.agents/
+frontend-legacy-backup-2026-06-06/
+greek_coach.db
+greek_coach.db.bak-20260606
+
+# Big binaries:
+*.onnx
+*.onnx.json
+*.wav
+*.db
+*.bak-*
+
+# Docs / images need an LLM key for semantic extraction — exclude for the
+# offline code graph. Remove these lines (and set DEEPSEEK_API_KEY/ANTHROPIC_API_KEY)
+# to also fold the design docs into the graph.
+*.md
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Config / data text that graphify treats as docs (needs an LLM key). Drop for
+# the offline code graph; the source tree (.py/.js/.jsx) is what we want mapped.
+*.json
+*.txt
+*.html
+*.csv
+*.yaml
+*.yml
+*.toml
+*.ini
+*.cfg
+*.rst
+.env
+.env.*

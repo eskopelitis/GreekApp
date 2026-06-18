@@ -1,0 +1,32 @@
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+
+# Large binary models
+*.onnx
+*.onnx.json
+
+# Python venv
+venv/
+.venv/
+
+# Database files (user data, not source)
+*.db
+*.db.bak*
+
+# Build artifacts and analysis output
+graphify-out/
+frontend-legacy-backup-2026-06-06/
+
+# Tool Python environments (large, not source)
+tools/chatterbox-env/
+tools/whisper-dml/env/
+tools/supertonic/py/.venv/
+
+# Compiled binaries and model weights in tools
+tools/**/*.dll
+tools/**/*.exe
+tools/**/*.ort
