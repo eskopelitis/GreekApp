@@ -60,16 +60,45 @@ Download: https://ffmpeg.org/download.html
 Add `ffmpeg/bin` to PATH.
 
 ### 6. Piper TTS (for free local Greek voice)
-The app looks for:
+
+**Piper binaries** — download the Windows release from https://github.com/rhasspy/piper/releases  
+Extract into `tools/piper/` so you get `tools/piper/piper.exe` and the accompanying DLLs.
+
+**Greek voice model** — download from HuggingFace:  
+https://huggingface.co/rhasspy/piper-voices/tree/main/el/el_GR/rapunzelina
+
+Download both `low` and `medium` variants (`.onnx` + `.onnx.json` for each) and place them at the **repo root**:
 
 ```text
-C:\Users\anton\GreekApp\el_GR-rapunzelina-low.onnx
-C:\Users\anton\GreekApp\el_GR-rapunzelina-low.onnx.json
+GreekApp/el_GR-rapunzelina-low.onnx
+GreekApp/el_GR-rapunzelina-low.onnx.json
+GreekApp/el_GR-rapunzelina-medium.onnx
+GreekApp/el_GR-rapunzelina-medium.onnx.json
 ```
 
-You already added the ONNX model. Add the matching `.onnx.json` config next to it, then install the `piper` command-line app and make sure `piper` is in PATH.
-
 Greek target text will prefer Piper. English coaching feedback can still use Kokoro.
+
+### 7. Supertonic TTS models (optional — high-quality TTS)
+
+Download the four ONNX models from HuggingFace:  
+https://huggingface.co/Supertone/supertonic-3
+
+Place them in `tools/supertonic/assets/onnx/`:
+
+```text
+tools/supertonic/assets/onnx/text_encoder.onnx        (~35 MB)
+tools/supertonic/assets/onnx/duration_predictor.onnx
+tools/supertonic/assets/onnx/vector_estimator.onnx    (~245 MB)
+tools/supertonic/assets/onnx/vocoder.onnx             (~97 MB)
+```
+
+Then install the Python package:
+```powershell
+cd tools/supertonic/py
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install supertonic
+```
 
 ### 7. PyTorch with ROCm (AMD GPU)
 ```powershell
