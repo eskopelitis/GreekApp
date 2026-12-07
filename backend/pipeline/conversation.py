@@ -56,6 +56,14 @@ SCENARIO_BANK = [
         "opening_line_el": "Καλώς ήρθες! Πες μας για την οικογένειά σου.",
         "opening_line_en": "Welcome! Tell us about your family.",
     },
+    {"title":"Airport Check-in","description":"Show your passport and ask for a window seat at the airline counter.","level":"A1","category":"travel","persona":"Maria","opening_line_el":"Καλημέρα σας! Το διαβατήριό σας, παρακαλώ.","opening_line_en":"Good morning! Your passport, please."},
+    {"title":"On the Plane","description":"Ask the flight attendant for water and respond to a seatbelt reminder.","level":"A1","category":"travel","persona":"Niki","opening_line_el":"Παρακαλώ, δέστε τη ζώνη σας.","opening_line_en":"Please fasten your seatbelt."},
+    {"title":"The Airport Bus","description":"Ask a bus driver whether the bus goes to the city center.","level":"A1","category":"travel","persona":"Andreas","opening_line_el":"Καλημέρα! Πού θέλετε να πάτε;","opening_line_en":"Good morning! Where would you like to go?"},
+    {"title":"Ferry Tickets","description":"Buy a ticket and find out when the ferry leaves.","level":"A2","category":"travel","persona":"Eleni","opening_line_el":"Καλημέρα σας! Για ποιο νησί θέλετε εισιτήριο;","opening_line_en":"Good morning! Which island would you like a ticket for?"},
+    {"title":"Taxi to the Village","description":"Give a taxi driver your destination and ask how much the ride costs.","level":"A2","category":"travel","persona":"Dimitris","opening_line_el":"Γεια σας! Πού πάμε;","opening_line_en":"Hello! Where are we going?"},
+    {"title":"Grandma's Kitchen","description":"Greet your grandmother and tell her what you would like to eat.","level":"A1","category":"family","persona":"Maria","opening_line_el":"Έλα, παιδί μου! Πεινάς;","opening_line_en":"Come in, my child! Are you hungry?"},
+    {"title":"Catching Up with a Cousin","description":"Tell your cousin how your trip went and ask what they have been doing.","level":"A2","category":"family","persona":"Andreas","opening_line_el":"Έλα ρε! Πώς πήγε το ταξίδι;","opening_line_en":"Hey! How was the trip?"},
+    {"title":"Wrong Coffee","description":"Politely explain that you received the wrong coffee and ask for the one you ordered.","level":"A2","category":"food","persona":"Eleni","opening_line_el":"Συγγνώμη, υπάρχει κάποιο πρόβλημα;","opening_line_en":"Excuse me, is there a problem?"},
 ]
 
 
@@ -90,7 +98,7 @@ def _generate_scenarios_lm(progress: dict, history: list, count: int,
         },
     }
     prompt = f"""You design short spoken role-play scenarios for a Modern Greek learner.
-Generate {count} DISTINCT scenarios as strict JSON. Avoid titles already done.
+Generate {count} DISTINCT scenarios as strict JSON. Avoid titles already done. Treat the user request as a theme or journey: when it describes a trip, return chronologically connected, individually playable stops. Otherwise generate different real-life missions matching the request.
 
 Context:
 {json.dumps(context, ensure_ascii=False, indent=2)}
@@ -99,7 +107,7 @@ Return strict JSON only:
 {{"scenarios": [
   {{
     "title": "short English title",
-    "description": "one sentence on the situation",
+    "description": "one concrete learner mission achievable in 1–3 minutes; mention the setting and other person",
     "level": "A1|A2",
     "category": "food|greetings|travel|family|numbers|general",
     "persona": "a Greek first name for the character",
@@ -109,8 +117,12 @@ Return strict JSON only:
 ]}}
 
 Rules:
-- Keep scenarios practical and beginner-friendly.
-- The opening line must be a natural spoken Greek sentence.
+- Keep scenarios practical and beginner-friendly; vary setting, character and mission rather than recycling generic questions.
+- Each scene has one achievable communicative goal and a concrete opening question or request. Do not require perfect grammar to succeed.
+- For family visits, include everyday small talk, transport, food, invitations, and misunderstandings as appropriate; follow the learner's actual request rather than forcing these examples.
+- Use contemporary spoken Standard Modern Greek, with appropriate politeness: casual expressions such as έλα or ρε only between familiar speakers when natural. Do not force slang or use it with officials or strangers.
+- Limit the opening line to one short utterance at the specified level. Include an accurate English translation.
+- Where relevant, revisit a weak category in a different real-life context. Avoid turning the scene into a quiz.
 - No markdown, JSON only."""
 
     raw = _call_lm_json(
@@ -207,7 +219,7 @@ Conversation so far:
 The learner's LAST line was: "{last_user_line or '(they have not spoken yet)'}"
 
 Reply to THAT last line specifically, in ONE or two short, natural Modern Greek
-sentences suited to a {level} learner. Follow what the learner actually said even
+sentences suited to a {level} learner. Use contemporary spoken Standard Modern Greek; match register to the setting and relationship (casual expressions only when natural). Ask at most one question. When the learner is stuck, offer one brief usable phrase or a simple choice in character. Acknowledge a successful real-world request naturally; do not require perfect grammar or prolong a completed interaction with filler. Follow what the learner actually said even
 if it differs from the situation above — if they ask about the airport, help with
 the airport; do NOT redirect them to a different place. If they ask where/how/what,
 answer concretely first, then ask a small natural follow-up. Do NOT correct the
